@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人主页</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#home" class="brand" aria-label="HIGLASS 首页">
+      <img src="assets/logo-white.png" alt="HIGLASS">
+    </a>
+    <nav class="topnav" aria-label="顶部导航">
+      <a href="#home">首页</a>
+      <a href="#about">理念</a>
+      <a href="#work">硬件</a>
+      <a href="#skills">软件</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-reveal" id="home">
+      <div class="profile-card glow-card">
+        <div class="avatar">
+          <img src="assets/avatar.png" alt="个人头像">
+        </div>
+
+        <div class="intro">
+          <p class="eyebrow">玻璃深加工自动化整体解决方案</p>
+          <h1>ALL. IN. ONE.</h1>
+        </div>
+
+        <nav class="actions" aria-label="主页导航">
+          <a href="#about" class="button">我的理念</a>
+          <a href="#work" class="button">我的硬件</a>
+          <a href="#skills" class="button">我的软件</a>
+          <a href="#contact" class="button">联系我</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="content-section section-reveal glow-card" id="about">
+      <div class="about-layout">
+        <div class="about-copy">
+          <p class="eyebrow">About HIGLASS</p>
+          <h2>自动化理念</h2>
+          <p class="section-text">
+            <span class="about-trigger-line">各种加工设备的硬件配置只是一个玻璃加工企业的躯壳和形式</span><br>
+            而以数据为中心的自动化连线才是玻璃加工的灵魂和内容<br>
+            只有做到躯壳和灵魂的结合、形式与内容的统一<br>
+            玻璃加工才具有生命与活力<br>
+            总体的解决方案总是优于简单的将各个设备累加
+          </p>
+          <div class="tags" aria-label="能力标签">
+            <span>资源数码化</span>
+            <span>作业可视化</span>
+            <span>加工自动化</span>
+            <span>数据系统化</span>
+            <span>过程追溯化</span>
+            <span>决策智能化</span>
+          </div>
+        </div>
+        <div class="about-image-frame">
+          <img src="assets/automation-line.png?v=2" alt="玻璃加工自动化连线" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-reveal glow-card" id="work">
+      <p class="eyebrow">Hardware</p>
+      <h2>硬件</h2>
+      <p class="section-text">结构坚固、运行稳定、控制精准，为自动化生产提供可靠硬件保障。</p>
+      <div class="work-grid">
+        <article class="work-card glow-card" data-gallery="sorting">
+          <span class="work-label">Sorting</span>
+          <h3 data-gallery-heading>立式车动理片</h3>
+          <p data-gallery-description>磨边前对玻璃进行梳理，满足磨边需求及按序落架需求；钢化之前对玻璃按订单或品种进行梳理和缓存，以满足钢化摆片需求；中空之前对玻璃进行订单或品种的梳理和缓存，并满足中空玻璃加工配对需求。</p>
+          <div class="work-gallery">
+            <div class="gallery-thumbs" aria-label="分拣设备图片选择">
+              <button class="gallery-thumb is-active" type="button" data-gallery-thumb data-src="assets/sorting-equipment.png" data-alt="立式车动理片" data-title="立式车动理片" data-description="磨边前对玻璃进行梳理，满足磨边需求及按序落架需求；钢化之前对玻璃按订单或品种进行梳理和缓存，以满足钢化摆片需求；中空之前对玻璃进行订单或品种的梳理和缓存，并满足中空玻璃加工配对需求。" aria-label="显示立式车动理片" aria-pressed="true">
+                <img src="assets/sorting-equipment.png" alt="" loading="lazy">
+              </button>
+              <button class="gallery-thumb" type="button" data-gallery-thumb data-src="assets/sorting-hollow-line.png" data-alt="立式笼动理片" data-title="立式笼动理片" data-description="磨边前对玻璃进行梳理，满足磨边需求及按序落架需求；钢化之前对玻璃进行梳理和缓存，以满足钢化工艺摆片需求；中空之前对玻璃进行梳理，并满足中空玻璃加工配对需求。" aria-label="显示立式笼动理片" aria-pressed="false">
+                <img src="assets/sorting-hollow-line.png" alt="" loading="lazy">
+              </button>
+              <button class="gallery-thumb" type="button" data-gallery-thumb data-src="assets/sorting-mobile-fork.png" data-alt="移动式货叉理片" data-title="移动式货叉理片" data-description="主要用于电子、家电、卫浴等玻璃加工行业进行堆垛、存储和分拣，可稳定、高效的实现各工序之间的自动化加工方式。可避免人为搬运造成的玻璃划伤及污迹。效率高、无差错，可极大的的降低加工成本。" aria-label="显示移动式货叉理片" aria-pressed="false">
+                <img src="assets/sorting-mobile-fork.png" alt="" loading="lazy">
+              </button>
+              <button class="gallery-thumb" type="button" data-gallery-thumb data-src="assets/sorting-single-fork.png" data-alt="升降式货叉理片" data-title="升降式货叉理片" data-description="主要用于电子、家电、卫浴等玻璃加工行业进行堆垛、存储和分拣，可稳定、高效的实现各工序之间的动化加工方式。可避免人为搬运造成的玻璃划伤及污迹。效率高、无差错，可极大的的降低加工成本。" aria-label="显示升降式货叉理片" aria-pressed="false">
+                <img src="assets/sorting-single-fork.png" alt="" loading="lazy">
+              </button>
+            </div>
+            <div class="work-image-frame has-image gallery-main-frame">
+              <img src="assets/sorting-equipment.png" alt="分拣设备" loading="lazy" data-gallery-main>
+            </div>
+          </div>
+        </article>
+        <article class="work-card glow-card" data-gallery="storage">
+          <span class="work-label">Storage</span>
+          <h3 data-gallery-heading>穿梭车架式仓储</h3>
+          <p data-gallery-description>在仓储内库存内进行统一调度，根据任务需求为多台切割机(2-6台)以架为单位自动切换调度原片，并对联机工作的多台切割机进行调度任务的时时优化。</p>
+          <div class="work-gallery">
+            <div class="gallery-thumbs" aria-label="仓储设备图片选择">
+              <button class="gallery-thumb is-active" type="button" data-gallery-thumb data-src="assets/storage-equipment.png" data-alt="穿梭车架式仓储" data-title="穿梭车架式仓储" data-description="在仓储内库存内进行统一调度，根据任务需求为多台切割机(2-6台)以架为单位自动切换调度原片，并对联机工作的多台切割机进行调度任务的时时优化。" aria-label="显示穿梭车架式仓储" aria-pressed="true">
+                <img src="assets/storage-equipment.png" alt="" loading="lazy">
+              </button>
+              <button class="gallery-thumb" type="button" data-gallery-thumb data-src="assets/storage-drawer.png" data-alt="抽屉式仓储" data-title="抽屉式仓储" data-description="具有多品种原片混合切割的生产特征，省却频繁更换原片而消耗的时间、人工及材料成本，一般适用于单台或两台切割机优化调度。" aria-label="显示抽屉式仓储" aria-pressed="false">
+                <img src="assets/storage-drawer.png" alt="" loading="lazy">
+              </button>
+              <button class="gallery-thumb" type="button" data-gallery-thumb data-src="assets/storage-gantry.png" data-alt="龙门包式仓储" data-title="龙门包式仓储" data-description="适用于玻璃加工、镀膜线前后、浮法线后端、非常方便的用于原片存储、吊装。效率高、无差错，可极大的的提高效率，尤其是可以大大提高浮法线原片仓库的场地利用率。" aria-label="显示龙门包式仓储" aria-pressed="false">
+                <img src="assets/storage-gantry.png" alt="" loading="lazy">
+              </button>
+              <button class="gallery-thumb" type="button" data-gallery-thumb data-src="assets/storage-accordion.png" data-alt="风琴开合式仓储" data-title="风琴开合式仓储" data-description="该仓储是一种多品种小批量的玻璃存取解决方案，可在有效的占地面积存放最大数量的原片。" aria-label="显示风琴开合式仓储" aria-pressed="false">
+                <img src="assets/storage-accordion.png" alt="" loading="lazy">
+              </button>
+            </div>
+            <div class="work-image-frame has-image gallery-main-frame">
+              <img src="assets/storage-equipment.png" alt="仓储设备" loading="lazy" data-gallery-main>
+            </div>
+          </div>
+        </article>
+        <article class="work-card glow-card" data-gallery="logistics">
+          <span class="work-label">Conveyor</span>
+          <h3 data-gallery-heading>旋转式上下片机</h3>
+          <p data-gallery-description>是一种可以实现旋转上片的设备，料架数量可以实际需求灵活增减两到五个料架，料架均匀分布在上下片机的四周，尽可能减少换架次数，节约设备的场地，一台设备实现多台上片机的功能。</p>
+          <div class="work-gallery">
+            <div class="gallery-thumbs" aria-label="物流设备图片选择">
+              <button class="gallery-thumb is-active" type="button" data-gallery-thumb data-src="assets/logistics-equipment.png" data-alt="旋转式上下片机" data-title="旋转式上下片机" data-description="是一种可以实现旋转上片的设备，料架数量可以实际需求灵活增减两到五个料架，料架均匀分布在上下片机的四周，尽可能减少换架次数，节约设备的场地，一台设备实现多台上片机的功能。" aria-label="显示旋转式上下片机" aria-pressed="true">
+                <img src="assets/logistics-equipment.png" alt="" loading="lazy">
+              </button>
+              <button class="gallery-thumb" type="button" data-gallery-thumb data-src="assets/logistics-rotating-rack.png" data-alt="料架旋转平台" data-title="料架旋转平台" data-description="可方便实现上下片时料架的不停机自动切换，即平台上放有2个料架，平台在电机的驱动下旋转，将两个料架旋转切换。" aria-label="显示料架旋转平台" aria-pressed="false">
+                <img src="assets/logistics-rotating-rack.png" alt="" loading="lazy">
+              </button>
+              <button class="gallery-thumb" type="button" data-gallery-thumb data-src="assets/logistics-truss-unloader.png" data-alt="桁架上下片机" data-title="桁架上下片机" data-description="可实现多位置，多轴的上下片功能" aria-label="显示桁架上下片机" aria-pressed="false">
+                <img src="assets/logistics-truss-unloader.png" alt="" loading="lazy">
+              </button>
+              <button class="gallery-thumb" type="button" data-gallery-thumb data-src="assets/logistics-vertical-loader.png" data-alt="中空上下片机" data-title="中空上下片机" data-description="可实现单位置的上下片功能" aria-label="显示中空上下片机" aria-pressed="false">
+                <img src="assets/logistics-vertical-loader.png" alt="" loading="lazy">
+              </button>
+            </div>
+            <div class="work-image-frame has-image gallery-main-frame">
+              <img src="assets/logistics-equipment.png" alt="物流设备" loading="lazy" data-gallery-main>
+            </div>
+          </div>
+        </article>
+        <article class="work-card glow-card">
+          <span class="work-label">Laser</span>
+          <h3>激光打码</h3>
+          <p>激光硬件或标签机可实现快速而简便的标识打标或贴标，还为用户提供了易于使用的创建、编辑、管理及控制功能。激光打标可打最小 2x2mm（0.3秒）二维码，各种标识，二维码识别率100%准确。</p>
+          <div class="work-image-frame has-image">
+            <img src="assets/laser-marking.png" alt="激光打码" loading="lazy">
+          </div>
+        </article>
+        <article class="work-card glow-card">
+          <span class="work-label">Automatic Breakout Table</span>
+          <h3>自动掰片</h3>
+          <p>玻璃切割后人工掰片存在危险性、效率低及劳动强度大等问题，该系统可取代人工进行掰片及裁边。效率高、生产过程安全；掰片质量高，断口整齐。</p>
+          <div class="work-image-frame has-image">
+            <img class="visual-inspection-image" src="assets/automatic-breakout-table.png" alt="自动掰片" loading="lazy">
+          </div>
+        </article>
+        <article class="work-card glow-card">
+          <span class="work-label">Robot</span>
+          <h3>机器人应用</h3>
+          <p>可分类储存玻璃，每笼最多16组，每组3-5层，每层25-80片，每笼存储玻璃约3000片玻璃。主要用于电子、家电、卫浴等玻璃加工行业进行堆垛、存储和分拣，可稳定、高效的实现各工序之间的自动化加工方式。</p>
+          <div class="work-image-frame has-image">
+            <img class="robotics-image" src="assets/robotics-application.png" alt="机器人应用" loading="lazy">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section section-reveal glow-card" id="skills">
+      <p class="eyebrow">Software</p>
+      <h2>软件</h2>
+      <p class="section-text">智能控制、实时优化、数据驱动，助力生产线实现高效、稳定、智能化运行。</p>
+      <div class="skill-grid">
+        <article class="skill-card glow-card">
+          <span>ERP Management</span>
+          <h3>管理系统</h3>
+          <p>连接生产、供应链与管理数据，实现生产过程透明化、资源配置智能化和企业运营高效化。</p>
+          <div class="skill-image-frame">
+            <img src="assets/erp-management.png" alt="ERP管理系统界面">
+          </div>
+        </article>
+        <article class="skill-card glow-card">
+          <span>MES System</span>
+          <h3>生产控制</h3>
+          <p>通过实时采集生产数据、优化生产流程、精准追踪制造过程，实现智能工厂高效运行。</p>
+          <div class="skill-image-frame">
+            <img src="assets/mes-control.png" alt="MES控制系统界面">
+          </div>
+        </article>
+        <article class="skill-card glow-card">
+          <span>OPT Software</span>
+          <h3>版面优化</h3>
+          <p>不仅仅是简单的版面优化，还有更高级的顺序优化以及循环优化，即提高了玻璃切裁率，还方便了生产执行。</p>
+          <div class="skill-image-frame">
+            <img src="assets/opt-optimization.png" alt="OPT优化系统界面">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section section-reveal glow-card" id="contact">
+      <p class="eyebrow">Contact</p>
+      <h2>联系我</h2>
+      <p class="section-text">让一切从沟通开始...</p>
+      <div class="contact-details">
+        <div class="contact-row">
+          <a href="mailto:13817836688@139.com" class="button contact-label">邮件</a>
+          <a href="mailto:13817836688@139.com" class="contact-value">13817836688@139.com</a>
+        </div>
+        <div class="contact-row">
+          <span class="button contact-label">地址</span>
+          <span class="contact-value">上海市松江区顺庆路500号A栋202室</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js?v=2"></script>
+</body>
+</html>
